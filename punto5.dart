@@ -4,7 +4,7 @@
 import 'dart:io';
 import 'dart:math';
 
-void main(){
+void calcularHipotenusa(){
 
 print('Calculo de hipotenusa');
 

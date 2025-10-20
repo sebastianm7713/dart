@@ -5,7 +5,7 @@
 
 import 'dart:io';
 
-void main(){
+void calcularPlanilla(){
 
   print('Planilla de empleado');
 

@@ -5,7 +5,7 @@ import 'dart:io';
 // estudiante debe digitar sus tres notas y el sistema deberá darle el promedio del semestre.
 
 
-void main(){
+void calcularPromedio(){
 
   print('Promedio de notas');
 

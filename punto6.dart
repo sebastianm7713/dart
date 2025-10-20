@@ -7,7 +7,7 @@
 import 'dart:io';
 
 
-void main(){
+void convertirTemperatura(){
 
 print('Conversion de temperatura');
 print('Ingrese la temperatura en grados Celcius (°C): ');

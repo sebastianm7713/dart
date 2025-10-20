@@ -7,7 +7,7 @@
 
 import 'dart:io';
 
-void main (){
+void calcularPuntaje (){
 
   print('Puntaje de Torneo de futbol');
 

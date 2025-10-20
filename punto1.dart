@@ -7,7 +7,7 @@
 import 'dart:io';
 // import 'dart:math';
 
-void main () {
+void calcularDistancia () {
 
   //calcular distancia D = V * T
   print('distancia MRU');
